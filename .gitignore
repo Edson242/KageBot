@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+runs/
+bots/
+official-runner/target/
+*.log
+.DS_Store
+Thumbs.db
